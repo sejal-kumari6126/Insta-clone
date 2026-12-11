@@ -1,0 +1,19 @@
+img{
+    width: 10%;
+    object-fit: contain;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    background-color: #eae8cd;
+    box-shadow: 1px 1px 5px 1px rgba(0,0,0,0.75);
+    
+}
+ul{
+    font-size: 1.2rem;
+    padding-top: 20px;
+    display: flex;
+    list-style: none;
+    width: 100%;
+    justify-content:space-evenly ;
+}
