@@ -1,5 +1,6 @@
 import React from 'react'
 import InstagramLogo from '../assets/Instagram-logo.png'
+import './SignUp.css'
 export default function SignUp() {
   return (
     <div className="signup">
@@ -18,8 +19,9 @@ export default function SignUp() {
         <div>
             <input type = "password" name= "password" placeholder = "Password" id="password"/>
         </div>
-        <p className ="loginPara">By signing up, you agree to our Terms and Data Policy.</p>
-        <input type = "submit" id = "signup-btn" value = "Sign Up"/>
+        <p className ="loginPara" style={{ fontSize: '12px', textAlign: 'center', margin: 'auto' }}>By signing up, you agree to our Terms and Data Policy.</p>
+        <input type = "submit" id = "signup-btn" value = "Sign Up" className = "signup-btn"/>
+        <p>Already have an account? <a href = "./signIn" className = "sign-in"><span>Sign in</span></a></p>
         </div>
     </div>
   )
