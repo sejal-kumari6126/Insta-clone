@@ -1,8 +1,16 @@
-import React from 'react'
+import React,{useEffect} from 'react'
 import InstagramLogo from '../assets/Instagram-logo.png'
 import './SignUp.css'
 export default function SignUp() {
-  return (
+  const fetchData = async () =>{
+    const response  = await fetch('http://localhost:3000/');
+    const data = await response.json();
+    console.log(data);
+  }
+  useEffect(()=>{
+    fetchData();
+  },[])
+    return (
     <div className="signup">
         <div className = "form-container">
         <img className = "signup-logo"src={InstagramLogo} alt="Instagram logo" />
